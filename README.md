@@ -17,8 +17,8 @@ Aplicação demonstrativa para consulta de registros públicos de pessoas desapa
 ## Run locally
 
 ```bash
-git clone https://github.com/LalaGinger/Desaparecidos-PJC.git
-cd Desaparecidos-PJC
+git clone https://github.com/LalaGinger/missing-persons-platform.git
+cd missing-persons-platform
 npm ci
 npm run dev
 ```
